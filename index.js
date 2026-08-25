@@ -27,7 +27,7 @@ import { errorMiddleware } from "./src/middleware/errorMiddleware.js";
 import { logger } from "./src/utils/logger.js";
 
 // =====================================================
-// ENVIRONMENT
+// ENVIRONMENT SECTION
 // =====================================================
 
 dotenv.config();
